@@ -3,4 +3,4 @@
     * [How to test your apps in StepStone?](https://github.com/dsandeep97/BiologyAnimation/wiki/test-apps-in-stepstone)
     * [Editing StepStone production path](https://github.com/dsandeep97/BiologyAnimation/wiki/editing-stepstone-production-path)
     * [Local Automated testing of JavaScript apps](https://github.com/dsandeep97/BiologyAnimation/wiki/local-testing-of-js-apps)
-    * [What is iframe Resizer?]()                                                                                                       
+    * [What is iframe Resizer?](https://github.com/dsandeep97/BiologyAnimation/wiki/iframe-resizer)                                                                                                       
